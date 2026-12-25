@@ -1,8 +1,6 @@
 {
-  "version": "1.0.2",
-  "versionCode": 4,
-  "apk_url": "https://github.com/Mo1saudi/madinaty-updates/releases/download/v1.0.2/madinaty-1.0.2.apk",
-  "notes": "تحسين الأداء: 19,858 إلى 1,035 draw call، كاميرا 360، عدّاد FPS، وقت تحميل في اللوج.",
-  "min_android": "7.0",
-  "size_bytes": 72266997
+  "version": "1.0.4",
+  "versionCode": 6,
+  "apk_url": "https://github.com/Mo1saudi/madinaty-updates/releases/download/v1.0.4/madinaty-1.0.4.apk",
+  "notes": "loading screen + chunked build"
 }
